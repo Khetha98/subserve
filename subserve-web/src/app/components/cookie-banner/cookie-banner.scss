@@ -1,0 +1,49 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  max-width: 680px;
+  margin: 0 auto;
+  background: #0b3b2e;
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  font-size: 14px;
+}
+
+.cookie-banner p {
+  margin: 0;
+  flex: 1 1 280px;
+}
+
+.cookie-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-accept, .btn-decline {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-accept {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.btn-decline {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid #9ca3af;
+}
