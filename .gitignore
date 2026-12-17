@@ -16,4 +16,4 @@ npm-debug.log*
 yarn-debug.log*
 
 #backend-logs
-../subserve-backend/logs
+./subserve-backend/logs
