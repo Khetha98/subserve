@@ -19,6 +19,18 @@ import java.util.Collection;
 import java.util.List;
 import java.util.UUID;
 
+//register
+//Full name, email, password
+
+//sign in
+//email, password
+
+// - product
+//picture, name of item, price, material type
+//Add to bag button
+
+
+
 @Entity
 @Getter
 @Setter

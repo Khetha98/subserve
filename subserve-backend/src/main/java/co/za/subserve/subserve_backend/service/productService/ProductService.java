@@ -15,11 +15,9 @@ public class ProductService {
 
 
     private final ProductSnapshotRepository repository;
-    private final ProductSyncService syncService;
 
     public List<ProductSnapshot> getActiveProducts() {
 
-        syncService.syncIfNeeded();
 
         return repository.findByIsActiveTrue();
     }

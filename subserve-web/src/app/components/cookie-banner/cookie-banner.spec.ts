@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CookieBanner } from './cookie-banner';
+import { CookieBannerComponent } from './cookie-banner';
 
 describe('CookieBanner', () => {
-  let component: CookieBanner;
-  let fixture: ComponentFixture<CookieBanner>;
+  let component: CookieBannerComponent;
+  let fixture: ComponentFixture<CookieBannerComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CookieBanner],
+      imports: [CookieBannerComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(CookieBanner);
+    fixture = TestBed.createComponent(CookieBannerComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

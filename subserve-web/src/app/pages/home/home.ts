@@ -6,6 +6,7 @@ import { ProductModel } from '../../interfaces/product.model';
 import { ProductService } from '../../services/product.service';
 import { ProductCardComponent } from '../../components/product-card/product-card';
 import { RouterLink } from '@angular/router';
+import { AnalyticsService } from '../../services/analytics';
 
 declare const gtag: ((...args: any[]) => void) | undefined;
 
@@ -18,24 +19,9 @@ declare const gtag: ((...args: any[]) => void) | undefined;
   styleUrl: './home.scss',
 })
 export class HomeComponent {
-
-  
-
-  constructor(public productService: ProductService) {}
-
-  ngOnInit() {
-    //this.productService.getProducts().subscribe(data => {
-      //this.productService.products = data;
-      //console.log(data);
-    //});
-  }
+  constructor(private analytics: AnalyticsService) {}
 
   trackClick(action: string, label: string): void {
-    if (typeof gtag === 'function') {
-      gtag('event', action, {
-        event_label: label
-      });
-    }
+    this.analytics.trackEvent(action, label);
   }
-
 }
